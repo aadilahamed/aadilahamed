@@ -5,8 +5,6 @@
 
 - 🌱 I’m currently learning **MERN**
 
-- 👨‍💻 All of my projects are available at [My Github Profile](My Github Profile)
-
 - 📫 How to reach me **aadilkx@hotmail.com**
 
 <h3 align="left">Connect with me:</h3>
